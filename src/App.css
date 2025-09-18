@@ -1,0 +1,322 @@
+.App {
+  text-align: center;
+  height: 100%;
+}
+
+.container {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  background-color: #ffffff;
+}
+
+.left-panel {
+  flex: 1;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+}
+
+.overlay-text {
+  padding: 30px;
+  color: #ffffff;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+  width: 100%;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+}
+
+.overlay-text h1 {
+  font-size: 28px;
+  margin: 0 0 10px 0;
+  font-weight: 600;
+}
+
+.overlay-text p {
+  font-size: 16px;
+  margin: 0;
+  font-weight: 400;
+}
+
+.right-panel {
+  flex: 1;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  max-width: 450px;
+  margin: 0 auto;
+}
+
+.header {
+  font-size: 24px;
+  font-weight: 700;
+  color: #2a4365;
+  width: 100%;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 15px;
+  width: 100%;
+}
+
+.tab {
+  padding: 10px 30px;
+  border: none;
+  background-color: transparent;
+  color: #718096;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.tab:hover {
+  color: #2a4365;
+}
+
+.tab.active {
+  color: #2a4365;
+  font-weight: 600;
+}
+
+.tab.active::after {
+  content: '';
+  position: absolute;
+  bottom: -16px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background-color: #4bc0d9;
+  border-radius: 2px;
+}
+
+.description {
+  font-size: 14px;
+  color: #718096;
+  margin-bottom: 30px;
+  text-align: center;
+  max-width: 300px;
+  line-height: 1.6;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.form-group {
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+label {
+  display: block;
+  font-size: 14px;
+  color: #2a4365;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #cbd5e0;
+  border-radius: 6px;
+  font-size: 14px;
+  background-color: #ffffff;
+  transition: border-color 0.3s ease;
+  box-sizing: border-box;
+}
+
+input:focus {
+  outline: none;
+  border-color: #4bc0d9;
+  box-shadow: 0 0 0 3px rgba(75, 192, 217, 0.1);
+}
+
+.password-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.password-input {
+  padding-right: 40px;
+}
+
+.eye-icon {
+  position: absolute;
+  top: 50%;
+  right: 12px;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 18px;
+  color: #718096;
+  transition: color 0.3s ease;
+  user-select: none;
+}
+
+.eye-icon:hover {
+  color: #2a4365;
+}
+
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  font-size: 14px;
+  width: 100%;
+}
+
+.remember-me {
+  display: flex;
+  align-items: center;
+}
+
+.remember-me input {
+  margin-right: 8px;
+  accent-color: #4bc0d9;
+}
+
+.remember-me label {
+  color: #4a5568;
+  font-weight: 400;
+  margin: 0;
+}
+
+.forgot-password-btn {
+  background: none;
+  border: none;
+  color: #4bc0d9;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 14px;
+  padding: 0;
+}
+
+.forgot-password-btn:hover {
+  color: #2a4365;
+  text-decoration: underline;
+}
+
+.btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #2a4365;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover:not(:disabled) {
+  background-color: #1e2a44;
+}
+
+.btn:disabled {
+  background-color: #a0aec0;
+  cursor: not-allowed;
+}
+
+.error-message {
+  background-color: #fee;
+  color: #c33;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  border: 1px solid #fcc;
+}
+
+.register-link {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #718096;
+}
+
+.register-link a {
+  color: #4bc0d9;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.register-link a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    height: auto;
+    min-height: 100vh;
+  }
+
+  .left-panel {
+    height: 200px;
+    width: 100%;
+  }
+
+  .overlay-text {
+    padding: 20px;
+  }
+
+  .overlay-text h1 {
+    font-size: 22px;
+  }
+
+  .overlay-text p {
+    font-size: 14px;
+  }
+
+  .right-panel {
+    padding: 30px 20px;
+    max-width: 100%;
+  }
+
+  .header {
+    font-size: 22px;
+  }
+
+  .tab {
+    padding: 8px 20px;
+    font-size: 14px;
+  }
+
+  .description {
+    max-width: 100%;
+    margin-bottom: 20px;
+  }
+  
+  .options {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .tabs {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .tab.active::after {
+    bottom: -11px;
+  }
+}
